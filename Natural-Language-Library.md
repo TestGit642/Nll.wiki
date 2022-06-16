@@ -249,11 +249,8 @@ For Platform Info
 
 
 ### Print all the Network Information Regarding System that is being used
-Input
-```
+
 ମୁଦ୍ରଣ ("ନେଟୱର୍କ_ତଥ୍ୟ")
-```
-Output
 ```
 
 
